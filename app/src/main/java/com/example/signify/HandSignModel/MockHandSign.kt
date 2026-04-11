@@ -6,7 +6,7 @@ class MockHandSignModel {
     // Mock classify function that returns random hand signs
     fun classify(imageProxy: ImageProxy): String {
         // Simulate processing time
-        Thread.sleep(500)
+        Thread.sleep(700)
 
         // Return a random hand sign (e.g., "Thumbs Up", "Peace Sign", etc.)
         val mockHandSigns = listOf("Thumbs Up", "Peace Sign", "Okay", "Unknown")
